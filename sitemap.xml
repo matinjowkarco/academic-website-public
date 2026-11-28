@@ -62,6 +62,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matinjowkar.econ.work/library/" />
   </url>
   <url>
+    <loc>https://matinjowkar.econ.work/en/personal-statement/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matinjowkar.econ.work/en/personal-statement/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://matinjowkar.econ.work/personal-statement/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matinjowkar.econ.work/personal-statement/" />
+  </url>
+  <url>
     <loc>https://matinjowkar.econ.work/en/projects/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://matinjowkar.econ.work/en/projects/" />
     <xhtml:link rel="alternate" hreflang="fa" href="https://matinjowkar.econ.work/projects/" />
@@ -90,6 +96,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://matinjowkar.econ.work/en/library/" />
     <xhtml:link rel="alternate" hreflang="fa" href="https://matinjowkar.econ.work/library/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matinjowkar.econ.work/library/" />
+  </url>
+  <url>
+    <loc>https://matinjowkar.econ.work/personal-statement/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matinjowkar.econ.work/en/personal-statement/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://matinjowkar.econ.work/personal-statement/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matinjowkar.econ.work/personal-statement/" />
   </url>
   <url>
     <loc>https://matinjowkar.econ.work/projects/</loc>
