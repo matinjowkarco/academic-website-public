@@ -1,1 +1,0 @@
-import{n as e}from"./library.BWOwZjU8.js";var t=e;function n(e,n){if(n===`en`)return e;if(!Object.hasOwn(t,e))throw Error(`Missing collection translation: "${e}"`);return t[e]}export{n as t};
